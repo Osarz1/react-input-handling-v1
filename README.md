@@ -1,0 +1,1 @@
+A basic dynamic form builder built with React. Users can add fields of different types, fill them out using controlled inputs, and submit the form. Demonstrates controlled components, onChange handlers, and managing multiple inputs with a single state object.
